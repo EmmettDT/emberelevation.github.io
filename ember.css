@@ -156,3 +156,13 @@
   .brand{min-height:44px}
 }
 .ee-story-ig{display:inline-flex;align-items:center;min-height:44px}
+
+/* Coffee page: keep the origin story beside the details on desktop, recipe stays in the left column */
+.ee-coffee-education .origin-body .coffee .ee-recipe{grid-column:1}
+.ee-coffee-education .origin-body .coffee .ee-story-more .story{grid-column:auto;grid-row:auto;border:0;padding:0;margin:0}
+@media(min-width:901px){
+  .ee-coffee-education .origin-body .coffee .ee-story-more{grid-column:2;grid-row:1 / span 7;align-self:start;border-left:1px solid var(--line);padding-left:35px}
+}
+@media(max-width:900px){
+  .ee-coffee-education .origin-body .coffee .ee-story-more{grid-column:1;border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
+}
