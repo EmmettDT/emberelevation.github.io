@@ -187,3 +187,5 @@
 /* Every coffee grid (homepage, subscribe) goes to two columns before cards get narrow */
 @media(max-width:1099px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px!important}}
 @media(max-width:620px){.product-grid{gap:12px!important}}
+/* Seven-item menu on smaller laptops: slightly tighter tracking so it stays on one line with room either side */
+@media(min-width:1180px) and (max-width:1279px){.desktop-nav a{letter-spacing:.07em!important}}
