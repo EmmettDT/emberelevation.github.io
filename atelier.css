@@ -330,11 +330,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 
 /* Header fix (Dec 2026): no overlap at half-screen; menu centred on full screen */
 .brand{flex-shrink:0}
-@media(min-width:901px) and (max-width:1099px){
-.header-inner{padding-inline:22px;gap:16px}
-.desktop-nav{gap:10px;margin-inline:auto}
-.header-shop{padding:0 12px}
-}
 @media(min-width:1100px){
 .header-inner{display:grid;grid-template-columns:1fr auto 1fr}
 .desktop-nav{margin:0;justify-self:center}
