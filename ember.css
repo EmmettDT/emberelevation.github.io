@@ -190,8 +190,8 @@
 /* Seven-item menu on smaller laptops: slightly tighter tracking so it stays on one line with room either side */
 @media(min-width:1180px) and (max-width:1279px){.desktop-nav a{letter-spacing:.07em!important}}
 
-/* Contact photo: keep the Philos and the latte in frame */
-.ee-hero-photo img.ee-photo-philos{object-position:50% 42%}
-@media(max-width:900px){.ee-hero-photo img.ee-photo-philos{object-position:50% 85%}}
-@media(min-width:1800px){.ee-hero-photo img.ee-photo-philos{object-position:50% 75%}}
-@media(min-width:1600px) and (max-width:1799px){.ee-hero-photo img.ee-photo-philos{object-position:50% 58%}}
+/* Contact photo: keep the basket and the espresso stream in frame */
+.ee-hero-photo img.ee-photo-extraction{object-position:50% 46%}
+@media(min-width:1600px){.ee-hero-photo img.ee-photo-extraction{object-position:50% 43%}}
+@media(max-width:1350px) and (min-width:901px){.ee-hero-photo img.ee-photo-extraction{object-position:50% 48%}}
+@media(max-width:900px){.ee-hero-photo img.ee-photo-extraction{object-position:50% 37%}}
