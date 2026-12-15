@@ -236,23 +236,32 @@
 .ee-ws-audience .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 36px}
 .ee-ws-audience .eyebrow{margin:0}
 .ee-ws-audience ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 30px;font-family:var(--serif);font-size:clamp(19px,1.6vw,23px);line-height:1.3;color:var(--ink)}
-.ee-ws-editorial{background:var(--cream)}
-.ee-ws-editorial-inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,96px);align-items:start}
-.ee-ws-editorial-head .section-title{margin:0 0 28px}
-.ee-ws-pull{font-family:var(--serif);font-style:italic;font-size:clamp(21px,1.9vw,26px);line-height:1.45;color:var(--ink);margin:0;padding-left:22px;border-left:1px solid var(--copper)}
-.ee-ws-editorial-copy{padding-top:clamp(0px,3vw,46px)}
-.ee-ws-editorial-copy p{font-size:16px;line-height:1.85;color:var(--ink-soft);margin:0 0 20px;max-width:600px}
+.ee-ws-editorial{background:var(--cream);padding-bottom:clamp(64px,7vw,104px)!important}
+.ee-ws-editorial-head{margin-bottom:clamp(30px,3.5vw,48px)}
+.ee-ws-editorial-head .section-title{margin:0}
+.ee-ws-editorial-inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:start}
+.ee-ws-pull{font-family:var(--serif);font-style:italic;font-size:clamp(21px,1.9vw,26px);line-height:1.45;color:var(--ink);margin:4px 0 0;padding-left:22px;border-left:1px solid var(--copper)}
+.ee-ws-editorial-copy p{font-size:16px;line-height:1.85;color:var(--ink-soft);margin:0 0 20px;max-width:640px}
 .ee-ws-editorial-copy .inline-link{display:inline-block;margin-top:8px}
-@media(max-width:900px){.ee-ws-editorial-inner{grid-template-columns:1fr;gap:28px}.ee-ws-editorial-copy{padding-top:0}}
+@media(max-width:900px){.ee-ws-editorial-inner{grid-template-columns:1fr;gap:28px}}
 .ee-ws-steps{border-top:1px solid var(--line);padding-bottom:clamp(56px,6vw,88px)!important}
 .ee-ws-steps .ee-story-steps{margin-bottom:clamp(48px,5vw,72px)}
 .ee-ws-steps + .wholesale-original{padding-top:0!important}
 .ee-ws-steps + .wholesale-original .partner-section{margin-top:0}
-.ee-ws-partner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:start}
-.ee-ws-partner h2{margin:0 0 20px}
-.ee-ws-partner .ee-inquiry-form{margin-top:6px;max-width:none}
+.ee-ws-partner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5.5vw,84px);align-items:center}
+.ee-ws-partner h2{margin:0 0 20px;font-size:clamp(38px,3.6vw,54px);line-height:1.08}
+.ee-ws-partner .ee-inquiry-form{margin-top:0;max-width:none}
+.ee-ws-partner .ee-inquiry-form label:has(input[type=email]){grid-column:1/-1}
+.ee-ws-partner .ee-inquiry-form textarea{min-height:150px}
+.ee-ws-direct{margin:22px 0 0;font-size:13px;color:var(--on-dark-soft)}
+.ee-ws-direct a{color:var(--on-dark);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
 .ee-ws-assure{list-style:none;margin:24px 0 0;padding:0}
 .ee-ws-assure li{position:relative;padding:11px 0 11px 22px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:var(--on-dark)}
 .ee-ws-assure li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
 .ee-ws-assure li::before{content:"";position:absolute;left:2px;top:50%;width:7px;height:7px;margin-top:-4px;border:1px solid var(--copper);transform:rotate(45deg)}
 @media(max-width:900px){.ee-ws-partner{grid-template-columns:1fr}}
+.ee-ws-direct{color:rgba(244,239,230,.72)!important}
+.about-original .ee-ws-terms{background:var(--sand);border:1px solid var(--line);padding:clamp(26px,3vw,40px) 0;gap:0}
+.about-original .ee-ws-terms .detail-section{border-top:0;padding:0 clamp(22px,3vw,40px)}
+.about-original .ee-ws-terms .detail-section + .detail-section{border-left:1px solid var(--line-strong)}
+@media(max-width:900px){.about-original .ee-ws-terms{padding:0 clamp(22px,4vw,32px)}.about-original .ee-ws-terms .detail-section{padding:24px 0}.about-original .ee-ws-terms .detail-section + .detail-section{border-left:0;border-top:1px solid var(--line-strong)}}
