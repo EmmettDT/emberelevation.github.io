@@ -197,6 +197,6 @@
 @media(max-width:900px){.ee-hero-photo img.ee-photo-extraction{object-position:50% 37%}}
 
 /* Coffee page hero: espresso station photo */
-.ee-hero-photo img.ee-photo-station{object-position:30% 55%}
+.ee-hero-photo img.ee-photo-station{object-position:30% 66%}
 @media(min-width:1600px){.ee-hero-photo img.ee-photo-station{object-position:30% 66%}}
 @media(max-width:900px){.ee-hero-photo.ee-hero-photo-station{aspect-ratio:6/5;max-height:600px}.ee-hero-photo img.ee-photo-station{object-position:30% 54%}}
