@@ -224,3 +224,7 @@
 .ee-hero-photo img.ee-photo-portafilter{object-position:50% 63%}
 /* Our Story espresso shot: no richness boost */
 .ee-hero-photo img.ee-photo-extraction{filter:none}
+/* Home: full espresso setup */
+.ee-hero-photo img.ee-photo-setup{object-position:72% 30%}
+@media(min-width:901px) and (max-width:1150px){.ee-hero-photo img.ee-photo-setup{object-position:50% 30%}}
+@media(max-width:620px){.ee-hero-photo img.ee-photo-setup{object-position:74% 30%}}
