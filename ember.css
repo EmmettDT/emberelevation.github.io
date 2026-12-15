@@ -200,3 +200,19 @@
 .ee-hero-photo img.ee-photo-station{object-position:30% 66%}
 @media(min-width:1600px){.ee-hero-photo img.ee-photo-station{object-position:30% 66%}}
 @media(max-width:900px){.ee-hero-photo.ee-hero-photo-station{aspect-ratio:6/5;max-height:600px}.ee-hero-photo img.ee-photo-station{object-position:30% 54%}}
+
+/* Photo framing per page (Dec 2026) */
+.ee-hero-photo img.ee-photo-latte-workflow{object-position:50% 85%}
+.ee-hero-photo img.ee-photo-bag-ritual{object-position:50% 55%}
+@media(max-width:900px){.ee-hero-photo img.ee-photo-bag-ritual{object-position:50% 50%}}
+.ee-story-start-media img{object-position:50% 45%}
+/* iPhone only: square photo so nothing important gets cut off */
+@media(max-width:620px){
+  .ee-hero-photo,.ee-hero-photo.ee-hero-photo-station{aspect-ratio:1/1;max-height:none}
+  .ee-hero-photo img.ee-photo-ritual{object-position:50% 60%}
+  .ee-hero-photo img.ee-photo-latte-atelier{object-position:50% 50%}
+  .ee-hero-photo img.ee-photo-latte-workflow{object-position:50% 90%}
+  .ee-hero-photo img.ee-photo-bag-ritual{object-position:50% 60%}
+  .ee-hero-photo img.ee-photo-station{object-position:30% 72%}
+  .ee-hero-photo img.ee-photo-extraction{object-position:50% 40%}
+}
