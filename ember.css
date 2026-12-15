@@ -220,3 +220,7 @@
 /* Slightly richer photos (Dec 2026) */
 .ee-hero-photo img,.ee-story-start-media img,.about-original .founder-image img,.ee-founder-media video,.ee-shop-collection-media img{filter:saturate(1.1) contrast(1.06)}
 .product-card-media img{filter:saturate(1.1) contrast(1.06) drop-shadow(0 9px 14px #15141022)}
+/* Contact: portafilter of beans */
+.ee-hero-photo img.ee-photo-portafilter{object-position:50% 63%}
+/* Our Story espresso shot: no richness boost */
+.ee-hero-photo img.ee-photo-extraction{filter:none}
