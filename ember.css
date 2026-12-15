@@ -265,3 +265,4 @@
 .about-original .ee-ws-terms .detail-section{border-top:0;padding:0 clamp(22px,3vw,40px)}
 .about-original .ee-ws-terms .detail-section + .detail-section{border-left:1px solid var(--line-strong)}
 @media(max-width:900px){.about-original .ee-ws-terms{padding:0 clamp(22px,4vw,32px)}.about-original .ee-ws-terms .detail-section{padding:24px 0}.about-original .ee-ws-terms .detail-section + .detail-section{border-left:0;border-top:1px solid var(--line-strong)}}
+@media(min-width:901px){.ee-ws-editorial-inner{align-items:center}.ee-ws-pull{margin-top:0}}
